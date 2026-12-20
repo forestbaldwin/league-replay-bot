@@ -3,6 +3,8 @@
 This is a python script I wrote in 2022 that ran a YouTube channel on its own. 
 Every loop, it records a high KDA league of legends match, records the best player, makes the thumbnail and uploads the video
 
+![Videos the bot recorded and uploaded](images/leaguevideos.png)
+
 ## How it works
 
 1. Opens the league of graphs website, picks a random high kda master tier or above replay from NA, EUW or KR servers and downloads it
