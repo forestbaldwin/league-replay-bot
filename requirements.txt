@@ -1,0 +1,10 @@
+riotwatcher
+requests
+urllib3
+pyautogui
+pydirectinput
+pyperclip
+opencv-python
+pillow
+numpy
+simple-youtube-api

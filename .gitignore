@@ -1,0 +1,11 @@
+# keys and login files
+.env
+client_secrets.json
+credentials.storage
+
+# match data the script writes while running
+json_data.json
+
+# Python
+__pycache__/
+*.pyc
